@@ -28,7 +28,7 @@
     <link rel="icon" type="image/x-icon" href="LogoDKMSczyste.PNG">
 </head>
 
-<body onload="ile_wszystkich = document.querySelectorAll('.pytanie_prawda_falsz').length; pytanie_prawda_falsz();">
+<body onload="start_gry()">
     <header>
         <div>
             <picture>
@@ -75,6 +75,41 @@
                 Po oddaniu komórek krwiotwórczych organizm nie jest w stanie ich odtworzyć.<br />
             </div>
 
+            <div class="pytanie_prawda_falsz" data-pytanie_prawda_falsz="1">
+                Po przeszczepieniu komórek krwiotwórczych biorca może mieć grupę krwi taką jak dawca.
+            </div>
+
+            <div class="pytanie_prawda_falsz" data-pytanie_prawda_falsz="1">
+                Dawca może oddać komórki krwiotwórcze metodą aferezy, czyli poprzez pobranie krwi i oddzielenie z niej
+                potrzebnych komórek.
+            </div>
+
+            <div class="pytanie_prawda_falsz" data-pytanie_prawda_falsz="0">
+                Dawca i biorca komórek krwiotwórczych muszą mieć identyczną grupę krwi w układzie AB0.
+            </div>
+
+            <div class="pytanie_wpisz" data-wpisz_odp="HLA">
+                Układ antygenów tkankowych ważnych przy doborze dawcy.
+            </div>
+
+            <div class="pytanie_abcd" data-odpprawidlowa="Nowotworem układu krwiotwórczego"
+                data-odpb="Nowotworem układu pokarmowego" data-odpc="Chorobą układu oddechowego"
+                data-odpd="Zakażeniem wirusowym">
+                Czym jest białaczka?
+            </div>
+
+
+            <div class="pytanie_abcd" data-odpprawidlowa="Afereza" data-odpb="Transfuzja" data-odpc="Hemodializa"
+                data-odpd="Plazmafereza">
+                Metoda pobierania komórek krwiotwórczych z krwi obwodowej, polegająca na oddzieleniu krwiotwórczych
+                komórek
+                macierzystych od pozostałych składników krwi, to:
+            </div>
+
+            <div class="pytanie_abcd" data-odpprawidlowa="Szpik kostny" data-odpb="Okostna"
+                data-odpc="Chrząstka stawowa" data-odpd="Tkanka kostna zbita">
+                Tkanka znajdująca się wewnątrz kości, w której powstają komórki krwi, to:
+            </div>
 
 
         </div>

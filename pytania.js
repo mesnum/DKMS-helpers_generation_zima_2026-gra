@@ -736,9 +736,13 @@ function sprawdz_koniec_gry() {
     komunikat.innerHTML = '<p class="p_wynik">' + wynik + '</p> <p class="p_tekst">Nie udało się może następnym razem.</p>';
   }
 
-  document.querySelectorAll(".pytanie_prawda_falsz").forEach(function (p) {
-    p.style.display = "none";
-  });
+  document
+    .querySelectorAll(
+      ".pytanie_abcd, .pytanie_prawda_falsz, .pytanie_termometr, .pytanie_wpisz, .pytanie_wielokrotny"
+    )
+    .forEach(function (p) {
+      p.style.display = "none";
+    });
 
 }
 
@@ -762,4 +766,17 @@ function wczytaj_wszystkie_zadania_powtorzenie() {
   pytanie_wpisz();
   pytanie_wielokrotne();
   fiszki();
+}
+
+
+function start_gry() {
+  ile_wszystkich = document.querySelectorAll(
+    ".pytanie_abcd, .pytanie_prawda_falsz, .pytanie_termometr, .pytanie_wpisz, .pytanie_wielokrotny"
+  ).length;
+
+  pytanie_prawda_falsz();
+  pytanie_abcd();
+  termometr();
+  pytanie_wpisz();
+  pytanie_wielokrotne();
 }
