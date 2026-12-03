@@ -1336,3 +1336,17 @@ span.powitanie_zadaniownik {
   margin: 0 auto;
   height: 80px;
 }
+
+
+#stopka {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 1rem;
+  margin-top: 3rem;
+}
+
+#stopka>img {
+  display: block;
+  height: 4rem;
+}
