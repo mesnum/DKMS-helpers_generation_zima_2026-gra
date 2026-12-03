@@ -1,0 +1,88 @@
+#powtorz h1 {
+  font-size: 2rem;
+}
+
+#powtorz .pytanie_abcd,
+#powtorz .pytanie_prawda_falsz,
+#powtorz .pytanie_termometr,
+#powtorz .pytanie_wpisz,
+#powtorz .pytanie_wielokrotny,
+#powtorz .fiszka {
+  position: relative; /* potrzebne dla ::before */
+  margin-bottom: 1.5rem;
+}
+
+#powtorz .pytanie_abcd::before,
+#powtorz .pytanie_prawda_falsz::before,
+#powtorz .pytanie_termometr::before,
+#powtorz .pytanie_wpisz::before,
+#powtorz .pytanie_wielokrotny::before,
+#powtorz .fiszka::before {
+  content: "";
+  position: absolute;
+  left: -1rem;
+  top: 0;
+  width: 2px;
+  height: 0;
+  background: var(--k-t-a);
+  transition: height 0.3s ease, top 0.3s ease;
+}
+
+#powtorz .pytanie_abcd:hover::before,
+#powtorz .pytanie_prawda_falsz:hover::before,
+#powtorz .pytanie_termometr:hover::before,
+#powtorz .pytanie_wpisz:hover::before,
+#powtorz .pytanie_wielokrotny:hover::before,
+#powtorz .fiszka:hover::before {
+  top: 0;
+  height: 100%;
+}
+
+#licznik_wyniku {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+
+  flex-wrap: wrap;
+}
+
+#licznik_wyniku > div {
+  flex-grow: 1;
+}
+
+#licznik_wyniku > div ul {
+  list-style: none;
+  padding: 0;
+}
+
+#licznik_wyniku > div ul li {
+  margin: 5px 0;
+  padding-left: 25px;
+  position: relative;
+}
+
+#licznik_wyniku > div ul li::before {
+  content: "";
+  width: 15px;
+  height: 15px;
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-block;
+}
+
+#licznik_wyniku > div ul li:nth-child(1)::before {
+  background-color: var(--k-tlo); /* Niewypełnione */
+}
+#licznik_wyniku > div ul li:nth-child(2)::before {
+  background-color: var(--zielony); /* Poprawne */
+}
+#licznik_wyniku > div ul li:nth-child(3)::before {
+  background-color: var(--czerwony); /* Błędne */
+}
+
+#licznik_wyniku canvas {
+  margin: 0 auto;
+}

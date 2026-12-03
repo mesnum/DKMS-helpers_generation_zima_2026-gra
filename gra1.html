@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Podpiecie font awesome -->
+    <script src="https://kit.fontawesome.com/1e9b1f8660.js" crossorigin="anonymous"></script>
+
+    <!-- Podpiecie google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+
+    <!-- Podpiecie chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Podpiecie JS -->
+    <script src="pytania.js"></script>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="pomocnicze/style_powtorzenie.css" />
+
+    <title>DKMS - Helpers generation - Gra</title>
+
+    <link rel="icon" type="image/x-icon" href="LogoDKMSczyste.PNG">
+</head>
+
+<body onload="ile_wszystkich = document.querySelectorAll('.pytanie_prawda_falsz').length; pytanie_prawda_falsz();">
+    <header>
+        <div>
+            <picture>
+                <source srcset="tlo.png" media="(max-width: 800px)" />
+                <img src="tlo.png" alt="Opis obrazu" />
+            </picture>
+        </div>
+    </header>
+
+    <main>
+
+
+        <div class="notatka" id="notatka">
+            <img class="obrazek" src="LogoDKMSczyste.PNG" alt="Opis obrazu" />
+
+            <h1>Mit czy Fakt?</h1>
+            <p>Sprawdź swoją wiedzę o dawstwie szpiku!</p>
+
+            <div class="pytanie_prawda_falsz" data-pytanie_prawda_falsz="0">
+                Szpik kostny pobiera się z kręgosłupa.<br />
+            </div>
+
+            <div class="pytanie_prawda_falsz" data-pytanie_prawda_falsz="1">
+                Rejestracja w bazie potencjalnych dawców jest bezpłatna.<br />
+            </div>
+
+            <div class="pytanie_prawda_falsz" data-pytanie_prawda_falsz="0">
+                Każdy zarejestrowany dawca na pewno kiedyś odda szpik.<br />
+            </div>
+
+            <div class="pytanie_prawda_falsz" data-pytanie_prawda_falsz="0">
+                Przeszczepienie komórek krwiotwórczych może uratować życie osobie chorej na białaczkę.<br />
+            </div>
+
+            <div class="pytanie_prawda_falsz" data-pytanie_prawda_falsz="1">
+                Dawcą może zostać tylko ktoś spokrewniony z pacjentem.<br />
+            </div>
+
+            <div class="pytanie_prawda_falsz" data-pytanie_prawda_falsz="0">
+                Komórki krwiotwórcze można pobrać z krwi obwodowej.<br />
+            </div>
+
+            <div class="pytanie_prawda_falsz" data-pytanie_prawda_falsz="1">
+                Po oddaniu komórek krwiotwórczych organizm nie jest w stanie ich odtworzyć.<br />
+            </div>
+
+
+
+        </div>
+    </main>
+
+
+</body>
+
+
+
+</html>
